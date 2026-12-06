@@ -1,5 +1,5 @@
 fastapi==0.143.3
-uvicorn==0.54.0
+uvicorn==0.55.0
 requests==2.34.2
 cryptography==50.0.2
 wakepy==1.0.0
